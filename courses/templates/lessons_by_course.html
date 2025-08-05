@@ -1,0 +1,9 @@
+
+<h1>Lessons in {{ course.title }}</h1>
+<ul>
+{% for lesson in lessons %}
+  <li><strong>{{ lesson.title }}</strong>: {{ lesson.content }}</li>
+{% empty %}
+  <li>No lessons found.</li>
+{% endfor %}
+</ul>

@@ -1,0 +1,7 @@
+
+services:
+- type: web
+  name: course-platform
+  env: python
+  buildCommand: "pip install -r requirements.txt"
+  startCommand: "gunicorn course_platform.wsgi"
